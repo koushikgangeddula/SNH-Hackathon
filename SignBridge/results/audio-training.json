@@ -1,0 +1,128 @@
+{
+  "fast": {
+    "temperature": 0.9623651293770905,
+    "held_out": {
+      "no": {
+        "precision": 0.7596899224806202,
+        "recall": 0.5240641711229946,
+        "f1-score": 0.620253164556962,
+        "support": 187.0
+      },
+      "stop": {
+        "precision": 0.877906976744186,
+        "recall": 0.8206521739130435,
+        "f1-score": 0.848314606741573,
+        "support": 184.0
+      },
+      "unknown": {
+        "precision": 0.8501006036217303,
+        "recall": 0.9430803571428571,
+        "f1-score": 0.8941798941798942,
+        "support": 896.0
+      },
+      "yes": {
+        "precision": 0.9440559440559441,
+        "recall": 0.7894736842105263,
+        "f1-score": 0.8598726114649682,
+        "support": 171.0
+      },
+      "accuracy": 0.8546592489568846,
+      "macro avg": {
+        "precision": 0.8579383617256202,
+        "recall": 0.7693175965973553,
+        "f1-score": 0.8056550692358494,
+        "support": 1438.0
+      },
+      "weighted avg": {
+        "precision": 0.8530741352596962,
+        "recall": 0.8546592489568846,
+        "f1-score": 0.8486096183298305,
+        "support": 1438.0
+      }
+    },
+    "ece": 0.019592718700900916,
+    "bytes": 41073,
+    "splits": {
+      "train": {
+        "clips": 5275,
+        "speakers": 1143
+      },
+      "val": {
+        "clips": 1287,
+        "speakers": 270
+      },
+      "test": {
+        "clips": 1438,
+        "speakers": 337
+      }
+    },
+    "elapsed_s": 10.27349027799994,
+    "epochs": 65,
+    "warnings": [
+      "Stochastic Optimizer: Maximum iterations (65) reached and the optimization hasn't converged yet."
+    ]
+  },
+  "full": {
+    "temperature": 1.106533402949647,
+    "held_out": {
+      "no": {
+        "precision": 0.7569444444444444,
+        "recall": 0.5828877005347594,
+        "f1-score": 0.6586102719033232,
+        "support": 187.0
+      },
+      "stop": {
+        "precision": 0.9101796407185628,
+        "recall": 0.8260869565217391,
+        "f1-score": 0.8660968660968661,
+        "support": 184.0
+      },
+      "unknown": {
+        "precision": 0.8623853211009175,
+        "recall": 0.9441964285714286,
+        "f1-score": 0.9014384656366542,
+        "support": 896.0
+      },
+      "yes": {
+        "precision": 0.9452054794520548,
+        "recall": 0.8070175438596491,
+        "f1-score": 0.8706624605678234,
+        "support": 171.0
+      },
+      "accuracy": 0.8657858136300417,
+      "macro avg": {
+        "precision": 0.8686787214289948,
+        "recall": 0.790047157371894,
+        "f1-score": 0.8242020160511667,
+        "support": 1438.0
+      },
+      "weighted avg": {
+        "precision": 0.8646377257969751,
+        "recall": 0.8657858136300417,
+        "f1-score": 0.8616787831538837,
+        "support": 1438.0
+      }
+    },
+    "ece": 0.00873163610305394,
+    "bytes": 246232,
+    "splits": {
+      "train": {
+        "clips": 5275,
+        "speakers": 1143
+      },
+      "val": {
+        "clips": 1287,
+        "speakers": 270
+      },
+      "test": {
+        "clips": 1438,
+        "speakers": 337
+      }
+    },
+    "elapsed_s": 13.890525489999959,
+    "epochs": 65,
+    "warnings": [
+      "Stochastic Optimizer: Maximum iterations (65) reached and the optimization hasn't converged yet."
+    ]
+  }
+}

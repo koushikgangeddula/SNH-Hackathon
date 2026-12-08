@@ -1,0 +1,44 @@
+/workspace/scratch/906480919a6f/test-env/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796558775.457378      72 task_runner.cc:85] GPU suport is not available: INTERNAL: ; RET_CHECK failure (mediapipe/gpu/gl_context_egl.cc:84) egl_initializedUnable to initialize EGL
+W0000 00:00:1796558775.460661      72 gesture_recognizer_graph.cc:129] Hand Gesture Recognizer contains CPU only ops. Sets HandGestureRecognizerGraph acceleration to Xnnpack.
+I0000 00:00:1796558775.461939      72 hand_gesture_recognizer_graph.cc:250] Custom gesture classifier is not defined.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796558775.662966      78 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796558775.785857      76 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796558775.789196      78 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796558775.789433      78 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+test_absent (tests.test_api.API.test_absent) ... ok
+test_health (tests.test_api.API.test_health) ... ok
+test_invalid (tests.test_api.API.test_invalid) ... ok
+test_load_failure (tests.test_api.API.test_load_failure) ... Unavailable model fast (FileNotFoundError)
+Unavailable model full (FileNotFoundError)
+I0000 00:00:1796558775.821087      55 task_runner.cc:85] GPU suport is not available: INTERNAL: ; RET_CHECK failure (mediapipe/gpu/gl_context_egl.cc:84) egl_initializedUnable to initialize EGL
+Unavailable model camera (RuntimeError)
+Unavailable model isl (FileNotFoundError)
+ok
+test_obstruction (tests.test_api.API.test_obstruction) ... ok
+test_budget (tests.test_core.Core.test_budget) ... ok
+test_conflict (tests.test_core.Core.test_conflict) ... ok
+test_never_invent (tests.test_core.Core.test_never_invent) ... ok
+test_short_gap (tests.test_core.Core.test_short_gap) ... ok
+I0000 00:00:1796558775.851226      55 task_runner.cc:85] GPU suport is not available: INTERNAL: ; RET_CHECK failure (mediapipe/gpu/gl_context_egl.cc:84) egl_initializedUnable to initialize EGL
+W0000 00:00:1796558775.851478      55 gesture_recognizer_graph.cc:129] Hand Gesture Recognizer contains CPU only ops. Sets HandGestureRecognizerGraph acceleration to Xnnpack.
+I0000 00:00:1796558775.854817      55 hand_gesture_recognizer_graph.cc:250] Custom gesture classifier is not defined.
+W0000 00:00:1796558775.886538      84 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796558775.980024      84 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796558775.983394      89 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796558775.984026      89 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+test_model_selection_low_budget (tests.test_sensors.Sensors.test_model_selection_low_budget) ... ok
+test_motion_blocks_extrapolation (tests.test_sensors.Sensors.test_motion_blocks_extrapolation) ... ok
+test_no_hand_in_textured_scene (tests.test_sensors.Sensors.test_no_hand_in_textured_scene) ... W0000 00:00:1796558776.006842      85 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+ok
+test_nonoverlap (tests.test_sensors.Sensors.test_nonoverlap) ... ok
+test_real_audio (tests.test_sensors.Sensors.test_real_audio) ... ok
+test_stationary_tone (tests.test_sensors.Sensors.test_stationary_tone) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.692s
+
+OK

@@ -1,0 +1,334 @@
+{
+  "outage_trials": [
+    {
+      "rep": 0,
+      "policy": "adaptive",
+      "ms": 22.34588999999687,
+      "correct": true
+    },
+    {
+      "rep": 0,
+      "policy": "fixed",
+      "ms": 79.54366900003151,
+      "correct": true
+    },
+    {
+      "rep": 1,
+      "policy": "fixed",
+      "ms": 75.84179000014046,
+      "correct": true
+    },
+    {
+      "rep": 1,
+      "policy": "adaptive",
+      "ms": 11.797358999956487,
+      "correct": true
+    },
+    {
+      "rep": 2,
+      "policy": "adaptive",
+      "ms": 14.143061999902784,
+      "correct": true
+    },
+    {
+      "rep": 2,
+      "policy": "fixed",
+      "ms": 91.75504899985754,
+      "correct": true
+    },
+    {
+      "rep": 3,
+      "policy": "fixed",
+      "ms": 65.93696000004456,
+      "correct": true
+    },
+    {
+      "rep": 3,
+      "policy": "adaptive",
+      "ms": 11.749912999903245,
+      "correct": true
+    },
+    {
+      "rep": 4,
+      "policy": "adaptive",
+      "ms": 12.61023799997929,
+      "correct": true
+    },
+    {
+      "rep": 4,
+      "policy": "fixed",
+      "ms": 93.51643499985585,
+      "correct": true
+    },
+    {
+      "rep": 5,
+      "policy": "fixed",
+      "ms": 68.14684300002227,
+      "correct": true
+    },
+    {
+      "rep": 5,
+      "policy": "adaptive",
+      "ms": 9.947467000074539,
+      "correct": true
+    },
+    {
+      "rep": 6,
+      "policy": "adaptive",
+      "ms": 9.399741000152062,
+      "correct": true
+    },
+    {
+      "rep": 6,
+      "policy": "fixed",
+      "ms": 101.13401800003885,
+      "correct": true
+    },
+    {
+      "rep": 7,
+      "policy": "fixed",
+      "ms": 68.06763200006571,
+      "correct": true
+    },
+    {
+      "rep": 7,
+      "policy": "adaptive",
+      "ms": 10.328348000030019,
+      "correct": true
+    },
+    {
+      "rep": 8,
+      "policy": "adaptive",
+      "ms": 10.683197999924232,
+      "correct": true
+    },
+    {
+      "rep": 8,
+      "policy": "fixed",
+      "ms": 75.12971599999219,
+      "correct": true
+    },
+    {
+      "rep": 9,
+      "policy": "fixed",
+      "ms": 72.20110200000818,
+      "correct": true
+    },
+    {
+      "rep": 9,
+      "policy": "adaptive",
+      "ms": 11.800047999940944,
+      "correct": true
+    },
+    {
+      "rep": 10,
+      "policy": "adaptive",
+      "ms": 13.799183999935849,
+      "correct": true
+    },
+    {
+      "rep": 10,
+      "policy": "fixed",
+      "ms": 74.4132790000549,
+      "correct": true
+    },
+    {
+      "rep": 11,
+      "policy": "fixed",
+      "ms": 75.82868500003315,
+      "correct": true
+    },
+    {
+      "rep": 11,
+      "policy": "adaptive",
+      "ms": 16.628603000071962,
+      "correct": true
+    },
+    {
+      "rep": 12,
+      "policy": "adaptive",
+      "ms": 20.535572999961005,
+      "correct": true
+    },
+    {
+      "rep": 12,
+      "policy": "fixed",
+      "ms": 84.70470700012811,
+      "correct": true
+    },
+    {
+      "rep": 13,
+      "policy": "fixed",
+      "ms": 76.88648800012743,
+      "correct": true
+    },
+    {
+      "rep": 13,
+      "policy": "adaptive",
+      "ms": 11.020322999911514,
+      "correct": true
+    },
+    {
+      "rep": 14,
+      "policy": "adaptive",
+      "ms": 10.263508999969417,
+      "correct": true
+    },
+    {
+      "rep": 14,
+      "policy": "fixed",
+      "ms": 66.00593200005278,
+      "correct": true
+    },
+    {
+      "rep": 15,
+      "policy": "fixed",
+      "ms": 74.58787300015501,
+      "correct": true
+    },
+    {
+      "rep": 15,
+      "policy": "adaptive",
+      "ms": 13.51306099991234,
+      "correct": true
+    },
+    {
+      "rep": 16,
+      "policy": "adaptive",
+      "ms": 11.185688000068694,
+      "correct": true
+    },
+    {
+      "rep": 16,
+      "policy": "fixed",
+      "ms": 92.22996899984537,
+      "correct": true
+    },
+    {
+      "rep": 17,
+      "policy": "fixed",
+      "ms": 81.44334500002515,
+      "correct": true
+    },
+    {
+      "rep": 17,
+      "policy": "adaptive",
+      "ms": 10.864498000046297,
+      "correct": true
+    },
+    {
+      "rep": 18,
+      "policy": "adaptive",
+      "ms": 10.519574999989345,
+      "correct": true
+    },
+    {
+      "rep": 18,
+      "policy": "fixed",
+      "ms": 81.24716900010753,
+      "correct": true
+    },
+    {
+      "rep": 19,
+      "policy": "fixed",
+      "ms": 74.3697869997959,
+      "correct": true
+    },
+    {
+      "rep": 19,
+      "policy": "adaptive",
+      "ms": 10.205294999877879,
+      "correct": true
+    }
+  ],
+  "double_hand": {
+    "state": "clarify",
+    "events": [
+      "microphone absent",
+      "IMU unavailable",
+      "multiple hands: use one for a shortcut"
+    ]
+  },
+  "gap_timeline": [
+    {
+      "t": 0,
+      "side": "Right",
+      "kind": "observed",
+      "point": [
+        0.6211041212081909,
+        0.715492308139801
+      ],
+      "recovery_error": null
+    },
+    {
+      "t": 80,
+      "side": "Right",
+      "kind": "observed",
+      "point": [
+        0.6211041212081909,
+        0.715492308139801
+      ],
+      "recovery_error": null
+    },
+    {
+      "t": 160,
+      "side": "Right",
+      "kind": "observed",
+      "point": [
+        0.6211041212081909,
+        0.715492308139801
+      ],
+      "recovery_error": null
+    },
+    {
+      "t": 240,
+      "side": "Right",
+      "kind": "inferred",
+      "point": [
+        0.6211041212081909,
+        0.715492308139801
+      ],
+      "reference_radius90": 0.02598490674656351,
+      "age_ms": 80,
+      "basis": "last two observed wrists; Libras reference radius"
+    },
+    {
+      "t": 320,
+      "side": "Right",
+      "kind": "inferred",
+      "point": [
+        0.6211041212081909,
+        0.715492308139801
+      ],
+      "reference_radius90": 0.06295762482553668,
+      "age_ms": 160,
+      "basis": "last two observed wrists; Libras reference radius"
+    },
+    {
+      "t": 400,
+      "side": "Right",
+      "kind": "observed",
+      "point": [
+        0.6211041212081909,
+        0.715492308139801
+      ],
+      "recovery_error": 0.0
+    },
+    {
+      "t": 480,
+      "side": "Right",
+      "kind": "observed",
+      "point": [
+        0.6211041212081909,
+        0.715492308139801
+      ],
+      "recovery_error": null
+    }
+  ],
+  "isl_transfer": {
+    "n": 76,
+    "hold": 0.08820131104280685,
+    "estimated": 0.1263708881417947,
+    "radius_coverage": 0.2894736842105263
+  }
+}

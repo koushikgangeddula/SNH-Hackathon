@@ -1,0 +1,381 @@
+{
+  "clean": {
+    "n": 80,
+    "raw_macro_f1": 0.7791930339044091,
+    "decision_macro_f1": 0.7205722639933165,
+    "single_word_error_rate": 0.2833333333333333,
+    "suggestions": 40,
+    "audio_fault_flags": 4,
+    "p95_ms": 1.689012000076672
+  },
+  "0dB white noise": {
+    "n": 80,
+    "raw_macro_f1": 0.1,
+    "decision_macro_f1": 0.1,
+    "single_word_error_rate": 1.0,
+    "suggestions": 0,
+    "audio_fault_flags": 67,
+    "p95_ms": 1.7163984499802603
+  },
+  "replay": [
+    {
+      "case": "camera only",
+      "policy": "adaptive",
+      "route": [
+        "camera"
+      ],
+      "text": "yes",
+      "state": "suggest",
+      "score": 0.7281649708747864,
+      "server_ms": 142.0642980001503,
+      "reason": "Review before sharing",
+      "events": [
+        "microphone absent",
+        "IMU unavailable"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "camera only",
+      "policy": "fixed",
+      "route": [
+        "camera"
+      ],
+      "text": "yes",
+      "state": "suggest",
+      "score": 0.7281649708747864,
+      "server_ms": 121.70032099993477,
+      "reason": "Review before sharing",
+      "events": [
+        "microphone absent",
+        "IMU unavailable"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "audio only",
+      "policy": "adaptive",
+      "route": [
+        "full"
+      ],
+      "text": "yes",
+      "state": "suggest",
+      "score": 0.7539428615866541,
+      "server_ms": 1.4436550000027637,
+      "reason": "Review before sharing",
+      "events": [
+        "camera absent",
+        "IMU unavailable"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "audio only",
+      "policy": "fixed",
+      "route": [
+        "full"
+      ],
+      "text": "yes",
+      "state": "suggest",
+      "score": 0.7539428615866541,
+      "server_ms": 1.426800999979605,
+      "reason": "Review before sharing",
+      "events": [
+        "camera absent",
+        "IMU unavailable"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "both",
+      "policy": "adaptive",
+      "route": [
+        "camera",
+        "full"
+      ],
+      "text": "yes",
+      "state": "suggest",
+      "score": 0.7410539162307203,
+      "server_ms": 113.72608900001069,
+      "reason": "Review before sharing",
+      "events": [
+        "IMU unavailable"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "both",
+      "policy": "fixed",
+      "route": [
+        "camera",
+        "full"
+      ],
+      "text": "yes",
+      "state": "suggest",
+      "score": 0.7410539162307203,
+      "server_ms": 125.08249600000454,
+      "reason": "Review before sharing",
+      "events": [
+        "IMU unavailable"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "obstruction",
+      "policy": "adaptive",
+      "route": [
+        "full"
+      ],
+      "text": "yes",
+      "state": "suggest",
+      "score": 0.7539428615866541,
+      "server_ms": 11.985267999989446,
+      "reason": "Review before sharing",
+      "events": [
+        "camera dark, uniform or unstable",
+        "IMU unavailable"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "obstruction",
+      "policy": "fixed",
+      "route": [
+        "camera",
+        "full"
+      ],
+      "text": "yes",
+      "state": "suggest",
+      "score": 0.7539428615866541,
+      "server_ms": 71.60721699983696,
+      "reason": "Review before sharing",
+      "events": [
+        "camera dark, uniform or unstable",
+        "IMU unavailable",
+        "no visible hand"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "dim",
+      "policy": "adaptive",
+      "route": [
+        "camera"
+      ],
+      "text": null,
+      "state": "clarify",
+      "score": 0,
+      "server_ms": 65.29217399997833,
+      "reason": "Insufficient sensor evidence",
+      "events": [
+        "camera dark, uniform or unstable",
+        "microphone absent",
+        "IMU unavailable",
+        "no visible hand"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "dim",
+      "policy": "fixed",
+      "route": [
+        "camera"
+      ],
+      "text": null,
+      "state": "clarify",
+      "score": 0,
+      "server_ms": 59.885626000095726,
+      "reason": "Insufficient sensor evidence",
+      "events": [
+        "camera dark, uniform or unstable",
+        "microphone absent",
+        "IMU unavailable",
+        "no visible hand"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "temporary gap",
+      "policy": "adaptive",
+      "route": [
+        "camera"
+      ],
+      "text": null,
+      "state": "clarify",
+      "score": 0.22869186048154475,
+      "server_ms": 99.39314200005356,
+      "reason": "Unsupported or uncertain input. Repeat or type.",
+      "events": [
+        "microphone absent",
+        "IMU unavailable"
+      ],
+      "inferred": 2,
+      "recovery_error": [
+        0.0
+      ]
+    },
+    {
+      "case": "temporary gap",
+      "policy": "fixed",
+      "route": [
+        "camera"
+      ],
+      "text": null,
+      "state": "clarify",
+      "score": 0.22869186048154475,
+      "server_ms": 101.1195129999578,
+      "reason": "Unsupported or uncertain input. Repeat or type.",
+      "events": [
+        "microphone absent",
+        "IMU unavailable"
+      ],
+      "inferred": 2,
+      "recovery_error": [
+        0.0
+      ]
+    },
+    {
+      "case": "mismatch",
+      "policy": "adaptive",
+      "route": [
+        "camera",
+        "full"
+      ],
+      "text": null,
+      "state": "clarify",
+      "score": 0,
+      "server_ms": 113.29707599998073,
+      "reason": "Channels disagree. Confirm the intended message.",
+      "events": [
+        "IMU unavailable"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "mismatch",
+      "policy": "fixed",
+      "route": [
+        "camera",
+        "full"
+      ],
+      "text": null,
+      "state": "clarify",
+      "score": 0,
+      "server_ms": 114.82090000004064,
+      "reason": "Channels disagree. Confirm the intended message.",
+      "events": [
+        "IMU unavailable"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "silence",
+      "policy": "adaptive",
+      "route": [],
+      "text": null,
+      "state": "clarify",
+      "score": 0,
+      "server_ms": 1.0242819998893538,
+      "reason": "Insufficient sensor evidence",
+      "events": [
+        "camera absent",
+        "audio quiet or low contrast",
+        "IMU unavailable",
+        "no viable route within estimated budget"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "silence",
+      "policy": "fixed",
+      "route": [
+        "full"
+      ],
+      "text": null,
+      "state": "clarify",
+      "score": 0,
+      "server_ms": 1.7268110000259185,
+      "reason": "Insufficient sensor evidence",
+      "events": [
+        "camera absent",
+        "audio quiet or low contrast",
+        "IMU unavailable"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "all missing",
+      "policy": "adaptive",
+      "route": [],
+      "text": null,
+      "state": "clarify",
+      "score": 0,
+      "server_ms": 0.022087999923314783,
+      "reason": "Insufficient sensor evidence",
+      "events": [
+        "camera absent",
+        "microphone absent",
+        "IMU unavailable",
+        "no viable route within estimated budget"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    },
+    {
+      "case": "all missing",
+      "policy": "fixed",
+      "route": [],
+      "text": null,
+      "state": "clarify",
+      "score": 0,
+      "server_ms": 0.04242699992573762,
+      "reason": "Insufficient sensor evidence",
+      "events": [
+        "camera absent",
+        "microphone absent",
+        "IMU unavailable",
+        "no viable route within estimated budget"
+      ],
+      "inferred": 0,
+      "recovery_error": []
+    }
+  ],
+  "model_timings": {
+    "fast": {
+      "p50_ms": 0.5356295000638056,
+      "p95_ms": 0.9231962501303307,
+      "cpu_ms_per_call": 0.5899183333333309
+    },
+    "full": {
+      "p50_ms": 0.6273075000535755,
+      "p95_ms": 1.0297986500972904,
+      "cpu_ms_per_call": 0.6711847999999954
+    }
+  },
+  "process_peak_rss_kib_linux": 339612,
+  "explicit_conflict_contract": {
+    "state": "clarify",
+    "reason": "Channels disagree. Confirm the intended message.",
+    "score": 0
+  },
+  "weak_margin_contract": {
+    "state": "clarify",
+    "reason": "Unsupported or uncertain input. Repeat or type.",
+    "score": 0.4845
+  },
+  "noise_flag_f1": 0.8874172185430463
+}

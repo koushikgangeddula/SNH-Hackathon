@@ -1,0 +1,17 @@
+{
+  "1": {
+    "gain": 0.6478581606935169,
+    "radius": 0.06963661645112153,
+    "source": "Amrita validation wrists"
+  },
+  "2": {
+    "gain": 0.0,
+    "radius": 0.058023263829859645,
+    "source": "Amrita validation wrists"
+  },
+  "3": {
+    "gain": 0.0,
+    "radius": 0.027777820667392813,
+    "source": "Amrita validation wrists"
+  }
+}

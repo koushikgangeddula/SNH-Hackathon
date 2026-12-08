@@ -1,0 +1,12 @@
+[
+  "onboarding and mobile layout",
+  "typed confirmation and correction",
+  "camera unavailable and live API clarification",
+  "microphone unavailable and typed fallback",
+  "backend transport failure",
+  "offline communication",
+  "opt-in persistence, large text and erasure",
+  "browser to real keyword model and editable output",
+  "explicit permission denial",
+  "offline reload from cached app shell"
+]

@@ -1,0 +1,160 @@
+{"case": "clean", "file": "mini_speech_commands/yes/0135f3f2_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 4.167162999920038, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/0135f3f2_nohash_1.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.4521539999350352, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/023808be_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 2.0032610000271234, "quality": 0.9770244178173736}
+{"case": "clean", "file": "mini_speech_commands/yes/0397ecda_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.6436050000265823, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/05739450_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.614560000007259, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/0685264e_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.0976230000778742, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/0ac15fe9_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.3808380001592013, "quality": 0.997375}
+{"case": "clean", "file": "mini_speech_commands/yes/0b40aa8e_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.2890339999103162, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/15f04ff8_nohash_0.wav", "truth": "yes", "raw": "stop", "state": "clarify", "text": null, "ms": 1.2821350001104292, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/171b56dc_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.344498999969801, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/1746d7b6_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.6526439999324793, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/1aeef15e_nohash_1.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.2658370001190633, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/1c6e5447_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.270360000034998, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/1f3bece8_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.3627110001834808, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/1ffd513b_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.0904650000611582, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/229978fd_nohash_0.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.3318720000370377, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/229978fd_nohash_2.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.1787920000188024, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/24632875_nohash_1.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.1130300001696014, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/25132942_nohash_1.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.0326780000013969, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/yes/25132942_nohash_3.wav", "truth": "yes", "raw": "yes", "state": "suggest", "text": "yes", "ms": 1.0805879999224999, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/01bcfc0c_nohash_0.wav", "truth": "no", "raw": "no", "state": "suggest", "text": "no", "ms": 1.3816079999742215, "quality": 0.9995}
+{"case": "clean", "file": "mini_speech_commands/no/0397ecda_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4645680000739958, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/096456f9_nohash_0.wav", "truth": "no", "raw": "no", "state": "clarify", "text": null, "ms": 1.0698379999212193, "quality": 0.10897001151319297}
+{"case": "clean", "file": "mini_speech_commands/no/096456f9_nohash_1.wav", "truth": "no", "raw": "no", "state": "clarify", "text": null, "ms": 0.9978550001505937, "quality": 0.17019184633463527}
+{"case": "clean", "file": "mini_speech_commands/no/0bd689d7_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1754489999020734, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/0bde966a_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1351109999395703, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/0cd323ec_nohash_1.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.2760440001784445, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/10f2bb12_nohash_0.wav", "truth": "no", "raw": "no", "state": "suggest", "text": "no", "ms": 1.0482260001936083, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/1746d7b6_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.211265999927491, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/17c94b23_nohash_1.wav", "truth": "no", "raw": "no", "state": "clarify", "text": null, "ms": 1.6729910000776727, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/1890e5c3_nohash_0.wav", "truth": "no", "raw": "no", "state": "suggest", "text": "no", "ms": 1.495506000082969, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/18a1aab9_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.178663000018787, "quality": 0.9260608053840033}
+{"case": "clean", "file": "mini_speech_commands/no/18a1aab9_nohash_1.wav", "truth": "no", "raw": "no", "state": "clarify", "text": null, "ms": 1.1457069999778469, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/18a8f03f_nohash_0.wav", "truth": "no", "raw": "no", "state": "suggest", "text": "no", "ms": 1.2932390000059968, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/18a8f03f_nohash_1.wav", "truth": "no", "raw": "no", "state": "suggest", "text": "no", "ms": 1.171406999901592, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/18c54a68_nohash_1.wav", "truth": "no", "raw": "no", "state": "suggest", "text": "no", "ms": 1.9934110000576766, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/199da2bf_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.2562829999751557, "quality": 0.713672111303547}
+{"case": "clean", "file": "mini_speech_commands/no/19e246ad_nohash_1.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.2748550000196701, "quality": 0.32182392429298157}
+{"case": "clean", "file": "mini_speech_commands/no/1a4259c3_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.3145259999873815, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/no/1c6e5447_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1618559999533318, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/0135f3f2_nohash_0.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1930929999834916, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/0135f3f2_nohash_1.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 0.9819110000535147, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/01b4757a_nohash_1.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.3819929999954184, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/01b4757a_nohash_2.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.5436310000040976, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.2231569999130443, "quality": 0.9998125}
+{"case": "clean", "file": "mini_speech_commands/stop/05739450_nohash_1.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0406730000340758, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/05739450_nohash_2.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.062011999920287, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/07363607_nohash_1.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.293375999921409, "quality": 0.8821112071705445}
+{"case": "clean", "file": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.0195879999628232, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/0cd323ec_nohash_0.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.191653000205406, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/0cd323ec_nohash_1.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.0373149998486042, "quality": 0.9913931023113512}
+{"case": "clean", "file": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.1962879998463904, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/13d7b8c9_nohash_0.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.205426000069565, "quality": 0.9999375}
+{"case": "clean", "file": "mini_speech_commands/stop/15f04ff8_nohash_0.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.202152999894679, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/1816b768_nohash_1.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.2628839999706543, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/1816b768_nohash_2.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.4290039998741122, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/1816b768_nohash_3.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.1363700000401877, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/1890e5c3_nohash_0.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.254951999953846, "quality": 0.9999375}
+{"case": "clean", "file": "mini_speech_commands/stop/1890e5c3_nohash_1.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.0467879999396246, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/stop/18a8f03f_nohash_0.wav", "truth": "stop", "raw": "stop", "state": "suggest", "text": "stop", "ms": 1.3841760001014336, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/01b4757a_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.208627000096385, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/05739450_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 2.3802709999927174, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/05cf43ef_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.3315720000264264, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/0cd323ec_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.076532000070074, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/14df1e28_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0824959999808925, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/15f04ff8_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4276750000590255, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/1626bc5a_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4074999999138527, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/1626bc5a_nohash_1.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.5591280000535335, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/16db1582_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1234630001126789, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/171b56dc_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.043558999981542, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/1746d7b6_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0880689999339666, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/17c94b23_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.04633199998716, "quality": 0.9995625}
+{"case": "clean", "file": "mini_speech_commands/down/18a8f03f_nohash_1.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.2399689999256225, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/19e246ad_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.176960000066174, "quality": 0.268076604833236}
+{"case": "clean", "file": "mini_speech_commands/down/19f9c115_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.205798999990293, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/1a4259c3_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.3392299999850366, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/1a4259c3_nohash_2.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.3056020000021817, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/1a5b9ca4_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0864739999760786, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/1a5b9ca4_nohash_1.wav", "truth": "unknown", "raw": "no", "state": "suggest", "text": "no", "ms": 1.1380789999293484, "quality": 1.0}
+{"case": "clean", "file": "mini_speech_commands/down/1aeef15e_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0343980000016018, "quality": 1.0}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/0135f3f2_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4496250000775035, "quality": 0.2698908766767113}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/0135f3f2_nohash_1.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.5044939998460904, "quality": 0.30922619295402876}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/023808be_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1454989999037934, "quality": 0.2159936593245884}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/0397ecda_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0069519998978649, "quality": 0.38212541648579496}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/05739450_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0670339997886913, "quality": 0.32994348301131576}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/0685264e_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1743760001081682, "quality": 0.17017037267694743}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/0ac15fe9_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1921419998088822, "quality": 0.31570406220074376}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/0b40aa8e_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1087200000474695, "quality": 0.3035975111259501}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/15f04ff8_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4650190000793373, "quality": 0.35563492361082183}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/171b56dc_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.5862949999245757, "quality": 0.25785024130629186}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/1746d7b6_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4815189999808354, "quality": 0.31517147211091157}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/1aeef15e_nohash_1.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1105080000106682, "quality": 0.2894126357693293}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/1c6e5447_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.5352249999978085, "quality": 0.32148343420856856}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/1f3bece8_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0836760000074719, "quality": 0.26584002126961487}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/1ffd513b_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.270877000024484, "quality": 0.21181192767007187}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/229978fd_nohash_0.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0973819998980616, "quality": 0.33358025198946345}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/229978fd_nohash_2.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 2.0548710001548898, "quality": 0.28061338121050267}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/24632875_nohash_1.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.495679000072414, "quality": 0.28231530091009677}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/25132942_nohash_1.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.2709930001619796, "quality": 0.08544795024451819}
+{"case": "0dB white noise", "file": "mini_speech_commands/yes/25132942_nohash_3.wav", "truth": "yes", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4038650001566566, "quality": 0.1565694143584833}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/01bcfc0c_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4523520001148427, "quality": 0.2641997233868646}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/0397ecda_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.5833609998026077, "quality": 0.3632187552428531}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/096456f9_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.6433949999736797, "quality": 0.03404168360033827}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/096456f9_nohash_1.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.7014990000916441, "quality": 0.03823300116390595}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/0bd689d7_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.11328399998456, "quality": 0.36360125382533526}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/0bde966a_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 0.984438000159571, "quality": 0.0014226580152740809}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/0cd323ec_nohash_1.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1570700000902434, "quality": 0.2905555901271177}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/10f2bb12_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0826570000972424, "quality": 0.27360797436258316}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/1746d7b6_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.069006000079753, "quality": 0.26947690145295555}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/17c94b23_nohash_1.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0713379999742756, "quality": 0.3320999312909748}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/1890e5c3_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1607440001171199, "quality": 0.2998502141434814}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/18a1aab9_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.5631210001174622, "quality": 0.3337896911763833}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/18a1aab9_nohash_1.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.15983400019104, "quality": 0.30128976757842935}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/18a8f03f_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 2.076486000078148, "quality": 0.3224979752793606}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/18a8f03f_nohash_1.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 0.9949429997959669, "quality": 0.3677371809970566}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/18c54a68_nohash_1.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4488120000351046, "quality": 0.35273609484392227}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/199da2bf_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0232980000637326, "quality": 0.1942349037152218}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/19e246ad_nohash_1.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.5087530000528204, "quality": 0.07508085735395588}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/1a4259c3_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.3378900000589056, "quality": 0.3472122109495384}
+{"case": "0dB white noise", "file": "mini_speech_commands/no/1c6e5447_nohash_0.wav", "truth": "no", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4055220001409907, "quality": 0.3472994787696572}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/0135f3f2_nohash_0.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1386549999770068, "quality": 0.2525424164535201}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/0135f3f2_nohash_1.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.026628000090568, "quality": 0.2675975711629398}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/01b4757a_nohash_1.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1612959999638406, "quality": 0.3725713393643925}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/01b4757a_nohash_2.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.9273830000656744, "quality": 0.3705129433083551}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0860419999971782, "quality": 0.3016278048465498}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/05739450_nohash_1.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.027776000000813, "quality": 0.2521770050117901}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/05739450_nohash_2.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.02552199996353, "quality": 0.2360237508839821}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/07363607_nohash_1.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1225089999697957, "quality": 0.2865417828601862}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.490404999913153, "quality": 0.29107461075993546}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/0cd323ec_nohash_0.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.3685669998722005, "quality": 0.3926800103397813}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/0cd323ec_nohash_1.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.177467999923465, "quality": 0.3134570282984411}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1460059999990335, "quality": 0.38595966506484525}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/13d7b8c9_nohash_0.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.2794239999038837, "quality": 0.3790140770842583}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/15f04ff8_nohash_0.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1586230000375508, "quality": 0.3668056423516116}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/1816b768_nohash_1.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.3101100000767474, "quality": 0.2981461493974506}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/1816b768_nohash_2.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1998130000847596, "quality": 0.3252561674511746}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/1816b768_nohash_3.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0263020001275436, "quality": 0.28497285166190234}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/1890e5c3_nohash_0.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1647240000911552, "quality": 0.25188251205876117}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/1890e5c3_nohash_1.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.020651000089856, "quality": 0.2418008144215284}
+{"case": "0dB white noise", "file": "mini_speech_commands/stop/18a8f03f_nohash_0.wav", "truth": "stop", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0456719999183406, "quality": 0.3113957949205517}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/01b4757a_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.154800999984218, "quality": 0.260995250197843}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/05739450_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1105789999419358, "quality": 0.33736556301694887}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/05cf43ef_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0242309999739518, "quality": 0.30370025068557066}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/0cd323ec_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.123046999964572, "quality": 0.27235253706867557}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/14df1e28_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.2402039999415138, "quality": 0.23831576113696104}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/15f04ff8_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0417179998967185, "quality": 0.26968219299201557}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/1626bc5a_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0802760000387934, "quality": 0.23906475912960634}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/1626bc5a_nohash_1.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.114121000000523, "quality": 0.2428028075346921}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/16db1582_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.4424869998492795, "quality": 0.2589325653992631}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/171b56dc_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.7052939999757655, "quality": 0.13846204041921104}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/1746d7b6_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.3126950000241777, "quality": 0.28071499900449826}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/17c94b23_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1642270001175348, "quality": 0.3287750549852902}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/18a8f03f_nohash_1.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0588469999674999, "quality": 0.28189967069811867}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/19e246ad_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 2.9153309999401245, "quality": 0.07783614599222706}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/19f9c115_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.5803220001089358, "quality": 0.33658146151992707}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/1a4259c3_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1845579999771871, "quality": 0.31150330636016876}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/1a4259c3_nohash_2.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1925870001050498, "quality": 0.35605429074571365}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/1a5b9ca4_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1664740000014717, "quality": 0.23990584575263238}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/1a5b9ca4_nohash_1.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.0060790000352426, "quality": 0.256478966149692}
+{"case": "0dB white noise", "file": "mini_speech_commands/down/1aeef15e_nohash_0.wav", "truth": "unknown", "raw": "unknown", "state": "clarify", "text": null, "ms": 1.1122149999209796, "quality": 0.329114024333316}

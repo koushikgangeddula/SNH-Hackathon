@@ -1,0 +1,98 @@
+[
+  {
+    "file": "sign project/17.friend/NachikethFriend1.mov",
+    "target": "friend",
+    "state": "clarify",
+    "text": null,
+    "score": 0.0,
+    "ms": 286.2674740001694
+  },
+  {
+    "file": "sign project/17.friend/NachikethFriend2.mov",
+    "target": "friend",
+    "state": "clarify",
+    "text": null,
+    "score": 0.24405097282399396,
+    "ms": 223.64259300002232
+  },
+  {
+    "file": "sign project/17.friend/NachikethFriend3.mov",
+    "target": "friend",
+    "state": "clarify",
+    "text": null,
+    "score": 0.0,
+    "ms": 237.34118100014712
+  },
+  {
+    "file": "sign project/24.help/NachikethHelp1.mov",
+    "target": "help",
+    "state": "clarify",
+    "text": null,
+    "score": 0.0,
+    "ms": 220.30884399987372
+  },
+  {
+    "file": "sign project/24.help/NachikethHelp2.mov",
+    "target": "help",
+    "state": "clarify",
+    "text": null,
+    "score": 0.0,
+    "ms": 223.33729199999652
+  },
+  {
+    "file": "sign project/24.help/NachikethHelp3.mov",
+    "target": "help",
+    "state": "clarify",
+    "text": null,
+    "score": 0.0,
+    "ms": 223.76900599988403
+  },
+  {
+    "file": "sign project/6.fish/NachikethFish1.mp4",
+    "target": "unknown",
+    "state": "clarify",
+    "text": null,
+    "score": 0.3721218550966479,
+    "ms": 326.8900890000168
+  },
+  {
+    "file": "sign project/6.fish/NachikethFish2.mp4",
+    "target": "unknown",
+    "state": "clarify",
+    "text": null,
+    "score": 0.2938381794628687,
+    "ms": 302.1088259999942
+  },
+  {
+    "file": "sign project/6.fish/NachikethFish3.mp4",
+    "target": "unknown",
+    "state": "clarify",
+    "text": null,
+    "score": 0.320917941732466,
+    "ms": 312.3270370001592
+  },
+  {
+    "file": "sign project/9.hello/NachikethHello1.mp4",
+    "target": "hello",
+    "state": "clarify",
+    "text": null,
+    "score": 0.5062442781524823,
+    "ms": 316.52850699992996
+  },
+  {
+    "file": "sign project/9.hello/NachikethHello2.mp4",
+    "target": "hello",
+    "state": "clarify",
+    "text": null,
+    "score": 0.40546176676678064,
+    "ms": 321.500388000004
+  },
+  {
+    "file": "sign project/9.hello/Nachikethhello3.mp4",
+    "target": "hello",
+    "state": "clarify",
+    "text": null,
+    "score": 0.38400402613612084,
+    "ms": 332.1729320000486
+  }
+]

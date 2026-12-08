@@ -1,0 +1,2 @@
+mini_speech_commands/yes/0135f3f2_nohash_0.wav
+Speech Commands, Pete Warden and contributors, CC BY 4.0. Original WAV from the TensorFlow mini distribution.

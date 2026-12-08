@@ -1,0 +1,8 @@
+# Reproduction notes
+Python 3.12, x86-64 Linux CPU, MediaPipe XNNPACK. No CUDA or GPU is required. Exact direct dependencies appear in the requirements files. The delivered artifacts were checked by installing dependencies into a fresh virtual environment, running the unittest suite, starting the server, and exercising its browser workflow. Chromium Headless Shell 131.0.6778.85 executed the mobile-width checks. Docker and a native handset build were not executed.
+
+Read-only release integrity: run `(cd models && sha256sum -c SHA256SUMS)`. Training may produce numerically equivalent exports with different ZIP metadata/digests. Compare predictions, splits and metrics after retraining. Use single-thread BLAS during timing. The test fixture is a labelled recording and must remain marked as a replay. The warm CPU timings exclude network transport and the initial model load. results/unit-integration.log records the actual individual tests; results/browser.json lists completed browser checks.
+
+For local-host evaluation do not reuse the sample clip to optimize thresholds. Acquire a fresh held-out participant set for claims about new vocabulary or calibration. The three explicit signer filename groups are the only ones used, even though seven signers were reported in the source publication. Most of the source archive was deliberately excluded from this evaluation.
+
+The release archive contains both the working directory and a Git bundle of the snapshot. To make an ordinary clone without any hosted account, extract the archive then run `git clone SignBridge.bundle signbridge-checkout`. The app and experiments run directly from the extracted SignBridge directory as well.
